@@ -1,0 +1,50 @@
+{
+  "mode": "dry-run",
+  "synthetic": true,
+  "queue": [
+    {
+      "domain": "workflow-review.example",
+      "url": "https://workflow-review.example/guides/agency-automation",
+      "assessment": {
+        "score": 83,
+        "rationale": "Synthetic keyword fit: agency, automation, reporting, tools, workflow"
+      },
+      "evidence": {
+        "quote": "Its sample scenario assumes 10 hours saved per week, an hourly cost of $40, and $100 monthly software cost.",
+        "angle": "Transparent hypothetical savings model for agency automation"
+      },
+      "pitch": {
+        "subject": "Illustrative workflow calculator for your agency automation guide",
+        "body": "Hello editorial team, your agency automation guide covers workflow decisions. This synthetic calculator models 10 hours/week, $40/hour and $100/month as hypothetical inputs—not findings. If useful to your readers, consider adapting the methodology for a timed pilot. No backlink expected."
+      },
+      "status": "needs_human_review"
+    },
+    {
+      "domain": "agency-tools.example",
+      "url": "https://agency-tools.example/research/operations",
+      "assessment": {
+        "score": 67,
+        "rationale": "Synthetic keyword fit: agency, automation, operations, workflow"
+      },
+      "evidence": {
+        "quote": "Its sample scenario assumes 10 hours saved per week, an hourly cost of $40, and $100 monthly software cost.",
+        "angle": "Transparent hypothetical savings model for agency automation"
+      },
+      "pitch": {
+        "subject": "Illustrative workflow calculator for your agency operations research",
+        "body": "Hello editorial team, your agency operations research covers workflow decisions. This synthetic calculator models 10 hours/week, $40/hour and $100/month as hypothetical inputs—not findings. If useful to your readers, consider adapting the methodology for a timed pilot. No backlink expected."
+      },
+      "status": "needs_human_review"
+    }
+  ],
+  "rejected": [
+    {
+      "domain": "travel-notes.example",
+      "assessment": {
+        "score": 0,
+        "rationale": "Synthetic keyword fit: no relevant terms"
+      }
+    }
+  ],
+  "errors": []
+}
